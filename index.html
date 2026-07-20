@@ -99,6 +99,16 @@ class="hover:text-[#406093] transition-colors duration-300"
           >Organisasi</a
         >
         <a
+          href="#fasilitas"
+          class="block font-medium text-slate-600 hover:text-emerald-600"
+          >Fasilitas</a
+        >
+        <a
+          href="#wisata"
+          class="block font-medium text-slate-600 hover:text-emerald-600"
+          >Wisata</a
+        >
+        <a
           href="#potensi"
           class="block font-medium text-slate-600 hover:text-emerald-600"
           >Potensi & UMKM</a
@@ -1234,13 +1244,15 @@ Mengembangkan Sarana dan Prasarana serta Sistem yang Mendukung Kreativitas dan I
 
             </div>
 
-            <button
-                onclick="closeGallery()"
-                class="text-4xl text-slate-500 hover:text-red-500 transition">
+            <!-- Tombol Close -->
+<button
+    onclick="closeGallery()"
+    class="absolute top-4 right-4 z-50 flex items-center gap-2 bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-full shadow-lg transition duration-300">
 
-                &times;
+    <i class="bi bi-x-lg"></i>
+    <span class="hidden sm:inline">Tutup</span>
 
-            </button>
+</button>
 
         </div>
 
@@ -1301,427 +1313,536 @@ Mengembangkan Sarana dan Prasarana serta Sistem yang Mendukung Kreativitas dan I
 <script>
 function openGallery() {
     document.getElementById("galleryModal").classList.remove("hidden");
-    document.getElementById("galleryModal").classList.add("flex");
+    document.body.style.overflow = "hidden";
 }
 
 function closeGallery() {
-    document.getElementById("galleryModal").classList.remove("flex");
     document.getElementById("galleryModal").classList.add("hidden");
+    document.body.style.overflow = "auto";
 }
 </script>
-<section id="potensi" class="py-24 bg-white">
+
+    <section id="potensi" class="py-24 bg-slate-50">
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Heading -->
+
         <div class="text-center mb-14">
 
             <span class="text-sm font-bold uppercase tracking-wider bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
-                UMKM Desa
+
+                Potensi Ekonomi Desa
+
             </span>
 
-            <h2 class="text-4xl font-bold text-slate-900 mt-3">
-                Produk &
+            <h2 class="text-4xl font-bold mt-3 text-slate-900">
+
+                UMKM Unggulan
+
                 <span class="bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
-                    UMKM Unggulan
+
+                    Desa Cipamekar
+
                 </span>
+
             </h2>
 
-            <p class="text-slate-500 max-w-3xl mx-auto mt-4 leading-relaxed">
-                Desa Cipamekar memiliki berbagai pelaku UMKM yang bergerak di bidang kuliner, makanan olahan, perdagangan, dan industri rumahan sebagai penggerak perekonomian masyarakat.
+            <p class="text-slate-500 max-w-2xl mx-auto mt-4">
+
+                Berbagai produk unggulan hasil karya masyarakat Desa Cipamekar
+                yang memiliki kualitas, cita rasa khas, serta menjadi potensi
+                ekonomi yang terus berkembang.
+
             </p>
 
         </div>
 
-        <!-- Grid Card -->
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- GRID -->
 
-            <!-- UMKM 1 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
+
+            <!-- ================= TOP SARI ================= -->
+
+            <div
+            class="relative bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-500"
+            data-aos="fade-up">
+
+                <img
+                src="assets/img/Emping1.jpg"
+                class="w-full h-56 object-cover">
+
+                <div class="absolute top-4 right-4 bg-white rounded-full px-4 py-1 shadow">
+
+                    <span class="text-xs font-bold uppercase bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
+
+                        Unggulan
+
+                    </span>
+
                 </div>
 
                 <div class="p-6">
 
-                    <h3 class="text-xl font-bold text-slate-800">
+                    <p class="text-xs uppercase tracking-wider text-slate-400">
+
+                        Makanan Tradisional
+
+                    </p>
+
+                    <h3 class="text-xl font-bold mt-2">
+
                         TOP SARI
+
                     </h3>
 
-                    <p class="text-[#406093] font-medium mt-2">
-                        Produksi & Penjual Emping
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+
+                        UMKM yang memproduksi emping khas Desa Cipamekar
+                        dengan kualitas terbaik dan dibuat secara tradisional.
+
                     </p>
 
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Cieunteung RT.03 RW.01</span>
+                    <div class="flex items-center gap-2 mt-5 text-slate-500">
+
+                        <i class="bi bi-geo-alt-fill text-[#406093]"></i>
+
+                        Dusun Cieunteung
+
                     </div>
+
+                    <a
+                    href="#"
+                    class="mt-6 inline-flex items-center gap-2 font-semibold text-[#406093] hover:text-[#4C8CE4]">
+
+                        Hubungi Penjual
+
+                        <i class="bi bi-whatsapp"></i>
+
+                    </a>
 
                 </div>
 
             </div>
 
-            <!-- UMKM 2 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
 
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
+            <!-- ================= BU TINI ================= -->
+
+            <div
+            class="relative bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-500"
+            data-aos="fade-up"
+            data-aos-delay="100">
+
+                <img
+                src="assets/img/Ketan1.jpeg"
+                class="w-full h-56 object-cover">
+
+                <div class="absolute top-4 right-4 bg-white rounded-full px-4 py-1 shadow">
+
+                    <span class="text-xs font-bold uppercase bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
+
+                        Unggulan
+
+                    </span>
+
                 </div>
 
                 <div class="p-6">
 
-                    <h3 class="text-xl font-bold">
+                    <p class="text-xs uppercase tracking-wider text-slate-400">
+
+                        Olahan Beras Ketan
+
+                    </p>
+
+                    <h3 class="text-xl font-bold mt-2">
+
                         Bu Tini
+
                     </h3>
 
-                    <p class="text-[#406093] font-medium mt-2">
-                        Pangan Beras Ketan
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+
+                        Menghasilkan berbagai olahan pangan
+                        berbahan dasar beras ketan
+                        dengan cita rasa tradisional khas.
+
                     </p>
 
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Babakan Kadu RT.01 RW.01</span>
+                    <div class="flex items-center gap-2 mt-5 text-slate-500">
+
+                        <i class="bi bi-geo-alt-fill text-[#406093]"></i>
+
+                        Dusun Cieunteung
+
                     </div>
+
+                    <a
+                    href="#"
+                    class="mt-6 inline-flex items-center gap-2 font-semibold text-[#406093] hover:text-[#4C8CE4]">
+
+                        Hubungi Penjual
+
+                        <i class="bi bi-whatsapp"></i>
+
+                    </a>
 
                 </div>
 
             </div>
+                        <!-- ================= BU ECIN ================= -->
 
-            <!-- UMKM 3 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
+            <div
+            class="relative bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-500"
+            data-aos="fade-up"
+            data-aos-delay="200">
 
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
+                <img
+                src="assets/img/Ketan2.jpg"
+                alt="Olahan Beras Ketan"
+                class="w-full h-56 object-cover">
+
+                <div class="absolute top-4 right-4 bg-white rounded-full px-4 py-1 shadow">
+
+                    <span class="text-xs font-bold uppercase bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
+
+                        Unggulan
+
+                    </span>
+
                 </div>
 
                 <div class="p-6">
 
-                    <h3 class="text-xl font-bold">
+                    <p class="text-xs uppercase tracking-wider text-slate-400">
+
+                        Olahan Beras Ketan
+
+                    </p>
+
+                    <h3 class="text-xl font-bold mt-2">
+
                         Bu Ecin
+
                     </h3>
 
-                    <p class="text-[#406093] font-medium mt-2">
-                        Pangan Beras Ketan
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+
+                        Menyediakan aneka olahan pangan berbahan dasar
+                        beras ketan yang dibuat secara tradisional
+                        dengan cita rasa khas Desa Cipamekar.
+
                     </p>
 
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Babakan Kadu RT.01 RW.01</span>
+                    <div class="flex items-center gap-2 mt-5 text-slate-500">
+
+                        <i class="bi bi-geo-alt-fill text-[#406093]"></i>
+
+                        Dusun Cieunteung
+
                     </div>
+
+                    <a
+                    href="#"
+                    class="mt-6 inline-flex items-center gap-2 font-semibold text-[#406093] hover:text-[#4C8CE4]">
+
+                        Hubungi Penjual
+
+                        <i class="bi bi-whatsapp"></i>
+
+                    </a>
 
                 </div>
 
             </div>
 
-            <!-- UMKM 4 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
 
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
+            <!-- ================= MA UTAYA ================= -->
+
+            <div
+            class="relative bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-500"
+            data-aos="fade-up">
+
+                <img
+                src="assets/img/KS1.jpg"
+                alt="Keripik Singkong"
+                class="w-full h-56 object-cover">
+
+                <div class="absolute top-4 right-4 bg-white rounded-full px-4 py-1 shadow">
+
+                    <span class="text-xs font-bold uppercase bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
+
+                        Unggulan
+
+                    </span>
+
                 </div>
 
                 <div class="p-6">
 
-                    <h3 class="text-xl font-bold">
-                        Bu Wati
-                    </h3>
+                    <p class="text-xs uppercase tracking-wider text-slate-400">
 
-                    <p class="text-[#406093] font-medium mt-2">
-                        Penjual Keliling
-                    </p>
-
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Babakan Kadu RT.01 RW.01</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- UMKM 5 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
-                </div>
-
-                <div class="p-6">
-
-                    <h3 class="text-xl font-bold">
-                        Bp. Nana
-                    </h3>
-
-                    <p class="text-[#406093] font-medium mt-2">
-                        Penjual Bawang Goreng
-                    </p>
-
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Babakan Kadu RT.01 RW.01</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- UMKM 6 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
-                </div>
-
-                <div class="p-6">
-
-                    <h3 class="text-xl font-bold">
-                        Ma Utaya
-                    </h3>
-
-                    <p class="text-[#406093] font-medium mt-2">
                         Keripik Singkong
+
                     </p>
 
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Kebon Kalapa RT.01 RW.02</span>
+                    <h3 class="text-xl font-bold mt-2">
+
+                        Ma Utaya
+
+                    </h3>
+
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+
+                        Memproduksi keripik singkong renyah
+                        dengan bahan baku pilihan serta
+                        cita rasa gurih yang menjadi favorit masyarakat.
+
+                    </p>
+
+                    <div class="flex items-center gap-2 mt-5 text-slate-500">
+
+                        <i class="bi bi-geo-alt-fill text-[#406093]"></i>
+
+                        Dusun Cieunteung
+
                     </div>
+
+                    <a
+                    href="#"
+                    class="mt-6 inline-flex items-center gap-2 font-semibold text-[#406093] hover:text-[#4C8CE4]">
+
+                        Hubungi Penjual
+
+                        <i class="bi bi-whatsapp"></i>
+
+                    </a>
 
                 </div>
 
             </div>
+                        <!-- ================= BU NENI ================= -->
 
-            <!-- UMKM 7 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
+            <div
+            class="relative bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-500"
+            data-aos="fade-up"
+            data-aos-delay="100">
 
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
+                <img
+                src="assets/img/Comet1.jpg"
+                alt="Comet"
+                class="w-full h-56 object-cover">
+
+                <div class="absolute top-4 right-4 bg-white rounded-full px-4 py-1 shadow">
+
+                    <span class="text-xs font-bold uppercase bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
+
+                        Unggulan
+
+                    </span>
+
                 </div>
 
                 <div class="p-6">
 
-                    <h3 class="text-xl font-bold">
+                    <p class="text-xs uppercase tracking-wider text-slate-400">
+
+                        Distributor Makanan
+
+                    </p>
+
+                    <h3 class="text-xl font-bold mt-2">
+
                         Bu Neni
+
                     </h3>
 
-                    <p class="text-[#406093] font-medium mt-2">
-                        Distributor Comet
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+
+                        Menjalankan usaha produksi sekaligus distributor
+                        makanan ringan (Comet) yang telah dipasarkan
+                        ke berbagai wilayah sekitar.
+
                     </p>
 
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Kebon Kalapa RT.01 RW.02</span>
+                    <div class="flex items-center gap-2 mt-5 text-slate-500">
+
+                        <i class="bi bi-geo-alt-fill text-[#406093]"></i>
+
+                        Desa Cipamekar
+
                     </div>
+
+                    <a
+                    href="#"
+                    class="mt-6 inline-flex items-center gap-2 font-semibold text-[#406093] hover:text-[#4C8CE4]">
+
+                        Hubungi Penjual
+
+                        <i class="bi bi-whatsapp"></i>
+
+                    </a>
 
                 </div>
 
             </div>
 
-            <!-- UMKM 8 -->
-            <div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
 
-                <div class="h-48 bg-slate-100 flex items-center justify-center">
-                    <i class="bi bi-shop text-6xl text-[#406093]"></i>
+            <!-- ================= SITI KOMARIAH ================= -->
+
+            <div
+            class="relative bg-white rounded-3xl shadow-lg border border-slate-100 overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition duration-500"
+            data-aos="fade-up"
+            data-aos-delay="200">
+
+                <img
+                src="assets/img/Rangginang1.jpg"
+                alt="Sistik dan Raginang"
+                class="w-full h-56 object-cover">
+
+                <div class="absolute top-4 right-4 bg-white rounded-full px-4 py-1 shadow">
+
+                    <span class="text-xs font-bold uppercase bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
+
+                        Unggulan
+
+                    </span>
+
                 </div>
 
                 <div class="p-6">
 
-                    <h3 class="text-xl font-bold">
-                        Siti Komariah
-                    </h3>
+                    <p class="text-xs uppercase tracking-wider text-slate-400">
 
-                    <p class="text-[#406093] font-medium mt-2">
-                        Sistik • Keripik • Raginang
+                        Camilan Tradisional
+
                     </p>
 
-                    <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-                        <i class="bi bi-geo-alt-fill mt-1"></i>
-                        <span>Dusun Kebon Kalapa RT.01 RW.02</span>
+                    <h3 class="text-xl font-bold mt-2">
+
+                        Siti Komariah
+
+                    </h3>
+
+                    <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+
+                        Memproduksi sistik dan raginang dengan cita rasa
+                        gurih serta kualitas yang menjadi salah satu
+                        produk unggulan Desa Cipamekar.
+
+                    </p>
+
+                    <div class="flex items-center gap-2 mt-5 text-slate-500">
+
+                        <i class="bi bi-geo-alt-fill text-[#406093]"></i>
+
+                        Desa Cipamekar
+
                     </div>
+
+                    <a
+                    href="#"
+                    class="mt-6 inline-flex items-center gap-2 font-semibold text-[#406093] hover:text-[#4C8CE4]">
+
+                        Hubungi Penjual
+
+                        <i class="bi bi-whatsapp"></i>
+
+                    </a>
 
                 </div>
 
             </div>
-            <!-- UMKM 9 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Elin Tarliani</h3>
-        <p class="text-[#406093] font-medium mt-2">Sistik • Keripik • Raginang</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Kebon Kalapa RT.01 RW.02</span>
-        </div>
-    </div>
-</div>
 
-<!-- UMKM 10 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Atim</h3>
-        <p class="text-[#406093] font-medium mt-2">Papeda</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Kebon Kalapa RT.01 RW.02</span>
         </div>
-    </div>
-</div>
 
-<!-- UMKM 11 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
     </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Dewi Kania</h3>
-        <p class="text-[#406093] font-medium mt-2">Gorengan</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Kebon Kalapa RT.01 RW.02</span>
-        </div>
-    </div>
-</div>
 
-<!-- UMKM 12 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Euis Sarirasa</h3>
-        <p class="text-[#406093] font-medium mt-2">Kue Kering</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Kebon Kalapa RT.01 RW.02</span>
-        </div>
-    </div>
-</div>
+</section>
+    <!-- ================= LINKTREE ================= -->
 
-<!-- UMKM 13 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Karlina Setiawati</h3>
-        <p class="text-[#406093] font-medium mt-2">Seblak</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Kebon Kalapa RT.01 RW.02</span>
-        </div>
-    </div>
-</div>
+<section id="linktree" class="py-20 bg-white">
 
-<!-- UMKM 14 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Dedah</h3>
-        <p class="text-[#406093] font-medium mt-2">Serabi</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Sirahcipelang RT.01 RW.04</span>
-        </div>
-    </div>
-</div>
+    <div class="max-w-5xl mx-auto px-6">
 
-<!-- UMKM 16 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Uwar</h3>
-        <p class="text-[#406093] font-medium mt-2">Seblak Cuanki</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Sirahcipelang RT.02 RW.04</span>
-        </div>
-    </div>
-</div>
+        <!-- Heading -->
+        <div class="text-center mb-12">
 
-<!-- UMKM 17 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Wati / Engkos</h3>
-        <p class="text-[#406093] font-medium mt-2">Keripik & Makanan Ringan</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Sirahcipelang RT.04 RW.04</span>
-        </div>
-    </div>
-</div>
+            <span
+                class="text-sm font-bold uppercase tracking-wider bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
 
-<!-- UMKM 18 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Ulis</h3>
-        <p class="text-[#406093] font-medium mt-2">Gorengan</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Sirahcipelang RT.04 RW.04</span>
-        </div>
-    </div>
-</div>
+                Media Sosial
 
-<!-- UMKM 19 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Cep Rudi</h3>
-        <p class="text-[#406093] font-medium mt-2">Cuanki</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Sirahcipelang RT.05 RW.04</span>
-        </div>
-    </div>
-</div>
+            </span>
 
-<!-- UMKM 20 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Julaeha</h3>
-        <p class="text-[#406093] font-medium mt-2">Keripik</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Sirahcipelang RT.01 RW.04</span>
-        </div>
-    </div>
-</div>
+            <h2 class="text-4xl font-bold mt-3 text-slate-900">
 
-<!-- UMKM 21 -->
-<div class="bg-white rounded-3xl shadow-md hover:shadow-xl hover:-translate-y-2 duration-300 border border-slate-100 overflow-hidden">
-    <div class="h-48 bg-slate-100 flex items-center justify-center">
-        <i class="bi bi-shop text-6xl text-[#406093]"></i>
-    </div>
-    <div class="p-6">
-        <h3 class="text-xl font-bold">Hendi / Uju</h3>
-        <p class="text-[#406093] font-medium mt-2">Camilan Ringan</p>
-        <div class="flex items-start gap-2 text-sm text-slate-500 mt-4">
-            <i class="bi bi-geo-alt-fill mt-1"></i>
-            <span>Dusun Sirahcipelang RT.02 RW.04</span>
+                Linktree
+                <span class="bg-gradient-to-r from-[#406093] to-[#4C8CE4] bg-clip-text text-transparent">
+                    Desa Cipamekar
+                </span>
+
+            </h2>
+
+            <p class="text-slate-500 max-w-2xl mx-auto mt-4">
+                Temukan seluruh media sosial, informasi, dan tautan resmi
+                Desa Cipamekar dalam satu halaman. Ikuti perkembangan terbaru,
+                potensi desa, serta berbagai kegiatan masyarakat melalui Linktree resmi.
+            </p>
+
         </div>
-    </div>
-</div>
+
+        <!-- Card -->
+        <div
+            class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#406093] to-[#4C8CE4] p-10 text-white shadow-2xl">
+
+            <!-- Blur -->
+            <div class="absolute -top-16 -right-16 w-72 h-72 rounded-full bg-white/10 blur-3xl"></div>
+
+            <div class="absolute -bottom-20 -left-20 w-72 h-72 rounded-full bg-white/10 blur-3xl"></div>
+
+            <div class="relative z-10">
+
+                <div class="flex items-center gap-5">
+
+                    <div
+                        class="w-20 h-20 rounded-2xl bg-white/20 backdrop-blur flex items-center justify-center">
+
+                        <i class="bi bi-link-45deg text-5xl"></i>
+
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-3xl font-bold">
+                            Linktree Desa Cipamekar
+                        </h3>
+
+                        <p class="text-blue-100 mt-2">
+                            Seluruh akses media sosial resmi Desa Cipamekar dalam satu tautan.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-8">
+
+                    <a href="https://linktreecipamekar.vercel.app/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAb21jcATEfsFleHRuA2FlbQIxMQBzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadXDucM_spJe1i0_sIu6pAU6ZNPTcNVZbTUO7HR_PxM_LwiYH0lTpdGi3dCDA_aem_m1sWOB0TCQHy_Bm8UTMrZA"
+                        target="_blank"
+                        class="inline-flex items-center gap-3 bg-white text-[#406093] px-8 py-4 rounded-2xl font-bold hover:scale-105 transition duration-300 shadow-lg">
+
+                        <i class="bi bi-box-arrow-up-right"></i>
+
+                        Kunjungi Linktree
+
+                    </a>
+
+                </div>
+
+            </div>
+
         </div>
 
     </div>
